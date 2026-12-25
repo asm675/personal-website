@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Armaan Mann</title>
+  <meta name="description" content="Get in touch with Armaan Mann.">
+  <meta name="theme-color" content="#0d1722">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&family=Schibsted+Grotesk:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="wordmark" href="index.html"><span aria-hidden="true">AM</span>Armaan Mann</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+      </ul>
+      <a class="button solid" href="contact.html" aria-current="page">Get in touch</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head wrap">
+      <h1>Get in <em>touch.</em></h1>
+      <p class="lead">Write to me here, or use any of the links on this page.</p>
+    </header>
+
+    <div class="split wrap">
+      <!-- Create a form at formspree.io, then replace YOUR_FORM_ID with its ID. -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <!-- Spam trap: people never see this field, bots fill it in. -->
+        <input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+        <button class="button solid">Send message</button>
+        <p role="status"></p>
+      </form>
+      <dl class="links">
+        <div><dt>Email</dt><dd><a href="mailto:armaanmann12@gmail.com">armaanmann12@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/armaan-mann-7a3a50206/">armaan-mann</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/asm675">asm675</a></dd></div>
+      </dl>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="name">Armaan Mann</p>
+        <p class="muted">Data engineer in the Greater Toronto Area, Ontario.</p>
+        <p class="muted">© 2026</p>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/armaan-mann-7a3a50206/">LinkedIn</a></li>
+          <li><a href="https://github.com/asm675">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:armaanmann12@gmail.com">armaanmann12@gmail.com</a></li>
+          <li><a href="contact.html">Send a message</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career | Armaan Mann</title>
+  <meta name="description" content="Work experience and education of Armaan Mann, Data Engineer at Jana Corporation.">
+  <meta name="theme-color" content="#0d1722">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&family=Schibsted+Grotesk:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="wordmark" href="index.html"><span aria-hidden="true">AM</span>Armaan Mann</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="career.html" aria-current="page">Career</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+      </ul>
+      <a class="button solid" href="contact.html">Get in touch</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head wrap">
+      <h1>Clinical data first, <em>gas pipelines</em> now.</h1>
+      <p class="lead">My work and education, most recent first.</p>
+    </header>
+
+    <div class="section wrap">
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="muted">February 2026 to present</p>
+          <div>
+            <p class="accent">Jana Corporation</p>
+            <h2>Data Engineer</h2>
+            <p class="muted">Aurora, Ontario</p>
+            <p>I develop and maintain the pipelines that stage spatial data from Esri geodatabases and client sources for regulatory reporting. The deliverables go to U.S. natural gas operators.</p>
+            <p>I built a Python and SQL pipeline that pulls public datasets (USGS, SSURGO and FEMA) near pipeline centrelines into SQL Server. Loading them used to take two days by hand. It now takes 95% less time.</p>
+            <p>When the data is wrong, I trace it to the root cause. Graph-based connectivity checks in NetworkX and Shapely tell a true parallel loop from a duplicate label, so the fix happens upstream.</p>
+            <p>I also added pytest tests and logging to production pipelines, plus a check after every run that compares event-table mileage to system mileage.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="muted">2025</p>
+          <div>
+            <p class="accent">University of Toronto</p>
+            <h2>Bachelor’s in Computer Science (Honours)</h2>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="muted">September 2023 to August 2024</p>
+          <div>
+            <p class="accent">University Health Network</p>
+            <h2>Data Engineer Intern</h2>
+            <p class="muted">Toronto, Ontario</p>
+            <p>I built SQL and Python pipelines that prepare and validate sensitive clinical datasets for research teams.</p>
+            <p>I refactored the daily Python scripts so they take about 70% less time, and tuned slow SQL queries so they run in 50–60% less time.</p>
+            <p>I contributed to two research abstracts, submitted to the Canadian Society of Nephrology and the American Society of Nephrology.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="name">Armaan Mann</p>
+        <p class="muted">Data engineer in the Greater Toronto Area, Ontario.</p>
+        <p class="muted">© 2026</p>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/armaan-mann-7a3a50206/">LinkedIn</a></li>
+          <li><a href="https://github.com/asm675">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:armaanmann12@gmail.com">armaanmann12@gmail.com</a></li>
+          <li><a href="contact.html">Send a message</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
