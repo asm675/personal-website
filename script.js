@@ -22,11 +22,6 @@ form?.addEventListener('submit', async (event) => {
   const status = form.querySelector('[role="status"]');
   const button = form.querySelector('button');
 
-  if (form.action.includes('YOUR_FORM_ID')) {
-    status.textContent = 'This form isn’t connected yet, so nothing was sent.';
-    return;
-  }
-
   button.disabled = true;
   status.textContent = 'Sending…';
   try {
