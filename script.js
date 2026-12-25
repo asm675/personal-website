@@ -7,6 +7,14 @@ const observer = new IntersectionObserver((entries) => {
 });
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
+// The address is written as "name [at] site" in the HTML so simple email scrapers miss it.
+document.querySelectorAll('.email').forEach((el) => {
+  const link = document.createElement('a');
+  link.textContent = el.textContent.replace(' [at] ', '@').replace(' [dot] ', '.');
+  link.href = `mailto:${link.textContent}`;
+  el.replaceWith(link);
+});
+
 // Contact form (contact.html only)
 const form = document.querySelector('form');
 form?.addEventListener('submit', async (event) => {
